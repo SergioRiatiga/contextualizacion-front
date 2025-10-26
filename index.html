@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Serflix | Descubre tu proxima pelicula</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="bg-dark text-white py-3 mb-4">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+          <a href="index.html" class="h3 text-decoration-none">Serflix</a>
+          <form class="d-flex" role="search" onsubmit="return false">
+            <input
+              type="search"
+              id="searchInput"
+              class="form-control me-2"
+              placeholder="Titulo o actor..."
+              aria-label="Buscar"
+            />
+            <button type="button" id="searchBtn" class="btn btn-outline-light">
+              Buscar
+            </button>
+          </form>
+        </div>
+        <p class="m-0 small opacity-75">
+          Encuentra la próxima película o explora nuestro catálogo.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Seccion de filtros -->
+      <section class="mb-3">
+        <div class="row g-2">
+          <!-- Genero -->
+          <div class="col-12 col-sm-6 col-md-3">
+            <label for="genreFilter" class="form-label small m-0">Genero</label>
+            <select id="genreFilter" class="form-select">
+              <!-- aca aparecen todas las opciones -->
+            </select>
+          </div>
+          <!-- Año -->
+          <div class="col-6 col-sm-3 col-md-2">
+            <label for="genreFilter" class="form-label small m-0">Año</label>
+            <select id="yearFilter" class="form-select">
+              <option value="">Todos</option>
+            </select>
+          </div>
+          <!-- Ordenar -->
+          <div class="col-6 col-sm-3 col-md-2">
+            <label for="genreFilter" class="form-label small m-0"
+              >Ordenar</label
+            >
+            <select id="sortBy" class="form-select">
+              <option value="">Todos</option>
+              <option value="dateDesc">Recientes</option>
+              <option value="dateAsc">Antiguas</option>
+              <option value="titleAsc">A-Z</option>
+              <option value="titleDesc">Z-A</option>
+            </select>
+          </div>
+          <!-- Limpiar -->
+          <div
+            class="col-12 col-sm-6 col-md-3 d-flex align-items-end justify-content-sm-end"
+          >
+            <button id="clearFilters" class="btn btn-outline-secondary w-100">
+              Limpiar
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Seccion peliculas -->
+      <section id="movieGrid" class="row g-3" aria-live="polite">
+        <!-- tarjetas -->
+      </section>
+    </main>
+    <footer class="container py-4 text-center">
+      <hr />
+      <p class="small text-muted m-0">
+        Desarrollo de Software web Front-end. Sergio Riatiga
+      </p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
